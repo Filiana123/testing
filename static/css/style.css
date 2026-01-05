@@ -1,0 +1,702 @@
+:root {
+    --primary: #1e3c72;
+    --primary-dark: #0a1f44;
+    --secondary: #2a5298;
+    --bg-light: #ffffff;
+    --text-dark: #0a1f44;
+    --text-muted: #6c757d;
+    --table-stripe: #f5f8ff;
+    --table-head-bg: #1e3c72;
+    --white: #ffffff;
+}
+
+/* Body styling */
+/* body {
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+} */
+body {
+    background: var(--white);
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    display: block;
+}
+
+/* Background overlay logo */
+.bg-overlay-logo {
+    display: none;
+}
+
+
+
+/* Navbar full width */
+.navbar-navy {
+    width: 100%;
+    background: #1e3c72;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1000;
+}
+/* .navbar-navy {
+    width: 100%;
+    background: linear-gradient(180deg, var(--primary-dark) 0%, var(--white) 100%);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1000;
+} */
+
+.navbar-size {
+    padding-top: 0.4rem;
+    padding-bottom: 0.4rem;
+    margin-bottom: 0;
+}
+
+/* Hilangkan batas container biar full */
+.navbar .container,
+.navbar .container-nav {
+    max-width: 100% !important;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0;
+}
+
+/* Size */
+/* }
+
+/* .navbar-brand{
+    background-color: ;
+} */
+
+
+main,
+nav,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* body {
+    background-color: #a1a6aa;
+    position: relative;
+} */
+
+/* Tabel responsif dan proporsional */
+.table {
+    font-size: 0.875rem;
+    /* 14px */
+    word-wrap: break-word;
+    table-layout: auto;
+}
+
+/* Ukuran dan jarak kolom tabel */
+.table th,
+.table td {
+    padding: 0.5rem 0.75rem;
+    vertical-align: middle;
+    text-align: left;
+    max-width: 160px;
+    white-space: normal;
+}
+
+.table thead th {
+    background-color: var(--table-head-bg);
+    color: var(--white);
+    text-align: center;
+}
+
+
+/* Tabel striping */
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f2f2f2;
+}
+
+/* Tombol kecil agar tidak melebihi kolom */
+.btn-sm {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Heading dan Summary */
+h2,
+h3,
+h4,
+h5 {
+    font-weight: 600;
+    color: #333;
+}
+
+p.text-muted {
+    font-size: 0.9rem;
+    color: #6c757d !important;
+    margin-top: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+/* Ringkasan di bawah grafik agar sejajar */
+.bg-white.p-3.rounded.shadow-sm {
+    min-height: 280px;
+    overflow-x: auto;
+}
+
+/* Form filter */
+form select.form-select,
+form button {
+    font-size: 0.875rem;
+}
+
+/* Responsive container spacing */
+.container {
+    padding-bottom: 3rem;
+}
+
+
+/* Bagian ILS */
+/* form add transmission */
+.header-blue {
+    background-color: #001f3f;
+    /* navy blue */
+    color: white;
+    padding: 0.4rem 0.75rem;
+    border-radius: 0.4rem;
+    display: block;
+    font-weight: bold;
+    text-align: center;
+    /* supaya rata tengah */
+    margin: 0 auto 1rem auto;
+
+}
+
+
+.row-form {
+    background-color: #F5F7FA;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+/* Layer untuk isi utama agar tidak tertutup overlay */
+main,
+nav,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+}
+
+/* ----------- TABEL ----------- */
+.table {
+    font-size: 0.875rem;
+    word-wrap: break-word;
+    table-layout: auto;
+}
+
+.table th,
+.table td {
+    padding: 0.5rem 0.75rem;
+    vertical-align: middle;
+    text-align: left;
+    max-width: 160px;
+    white-space: normal;
+}
+
+.table thead th {
+    background-color: var(--table-head-bg);
+    color: var(--white);
+    text-align: center;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: var(--table-stripe);
+}
+
+/* ----------- HEADING & TEXT ----------- */
+h2,
+h3,
+h4,
+h5 {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+p.text-muted {
+    font-size: 0.9rem;
+    color: var(--text-muted) !important;
+    margin-top: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+/* ----------- FORM & BUTTON ----------- */
+form select.form-select,
+form button {
+    font-size: 0.875rem;
+}
+
+.btn-sm {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* ----------- KARTU RINGKASAN GRAFIK ----------- */
+.bg-white.p-3.rounded.shadow-sm {
+    min-height: 280px;
+    overflow-x: auto;
+}
+
+/* ----------- CONTAINER ----------- */
+.container {
+    padding-bottom: 3rem;
+}
+
+/* Media query untuk layar desktop atau layar yang lebih besar */
+@media (min-width: 768px) {
+    .chart-container {
+        height: 70vh;
+        /* Bisa diubah lebih besar di desktop */
+    }
+}
+
+/* ----------- LOGIN GLASS STYLE (Opsional) ----------- */
+
+
+/* Wave header */
+.wave-header {
+    display: none;
+}
+
+.wave-header svg {
+    position: relative;
+    display: block;
+    width: calc(120% + 1.3px);
+    height: 220px;
+}
+
+.wave-header .shape-fill {
+    fill: url(#gradient);
+}
+
+/* Login card */
+.login-card {
+    position: relative;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    animation: fadeInUp 1s ease;
+    margin: 20px 0;
+    /* biar ada jarak atas bawah */
+}
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.auth-hero {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    color: var(--white);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.auth-card {
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+.hero-logo {
+    max-width: 90px;
+    margin-bottom: 10px;
+}
+
+.brand-title {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.brand-subtitle {
+    opacity: 0.85;
+}
+
+.login-card h4 {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.login-card p {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* Input */
+.input-group-text {
+    background: transparent;
+    border: none;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 6px rgba(42, 82, 152, 0.4);
+}
+
+/* Tombol login */
+.btn-login {
+    border-radius: 12px;
+    padding: 0.8rem;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    border: none;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.btn-login:hover {
+    opacity: 0.95;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(30, 60, 114, 0.4);
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    border: none;
+}
+
+.btn-primary:hover {
+    filter: brightness(0.95);
+}
+
+.login-links a {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+/* Animasi */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .login-card {
+        margin: 15px;
+        padding: 1.5rem;
+    }
+
+    .login-card h4 {
+        font-size: 1.3rem;
+    }
+
+    .login-card p {
+        font-size: 0.85rem;
+    }
+
+    .wave-header {
+        height: 180px;
+    }
+
+    .wave-header svg {
+        height: 180px;
+    }
+}
+
+@media (min-width: 992px) {
+    .login-card {
+        width: 400px;
+        margin: 20px auto;
+    }
+}
+
+/* Footer khusus login */
+/* Footer login */
+.login-footer {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    text-align: center;
+    background: transparent;
+    /* <-- biar tidak ada kotak */
+    box-shadow: none;
+    /* <-- hilangkan shadow */
+    border: none;
+    /* <-- hilangkan garis kalau ada */
+}
+
+
+/* ----------- Side Bar ----------- */
+#sidebar {
+    width: 250px;
+    background: var(--white);
+    border-right: 1px solid #ddd;
+    position: fixed;
+    top: 0;
+    left: -250px;
+    height: 100%;
+    z-index: 1050;
+    transition: left 0.3s ease;
+    overflow-y: auto;
+}
+
+#sidebar.active {
+    left: 0;
+}
+
+.bg-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1040;
+    display: none;
+}
+
+.bg-overlay.show {
+    display: block;
+}
+
+
+#content {
+    transition: margin-left 0.3s ease;
+}
+
+#logoBtn {
+    cursor: pointer;
+}
+
+html,
+body,
+#content {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+#content {
+    padding: 0 !important;
+}
+
+/* Wrapper untuk konten agar lebih proporsional */
+.content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.surface-card {
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.page-title {
+    font-weight: 700;
+    color: var(--primary-dark);
+    letter-spacing: 0.4px;
+}
+
+
+.home-section {
+    background: var(--white);
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: visible;
+
+}
+
+
+
+.home-title {
+    font-size: 4rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--primary-dark);
+}
+
+
+.swiper {
+    width: 100%;
+    max-width: 900px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.swiper-slide:hover img {
+    filter: grayscale(50);
+}
+
+.swiper-slide {
+    background-position: center;
+    background-size: cover;
+    width: 300px;
+    height: 400px;
+    transition: all 0.4s ease;
+    filter: blur(4px) brightness(60%);
+    border-radius: 20px;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    border-radius: 20px 20px 20px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    /* opsional bayangan */
+}
+
+.swiper-slide-active {
+    filter: blur(0) brightness(100%);
+    transform: scale(1.05);
+}
+
+.overlay-text {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 24px;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+
+.header-logo {
+    padding-left: 20px;
+    padding-top: 15px;
+}
+
+.home-section {
+    text-align: left;
+    padding: 20px;
+}
+
+.home-title {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.lead {
+    font-size: 18px;
+}
+
+/* Responsif  */
+@media (max-width: 768px) {
+    .home-title {
+        font-size: 28px;
+    }
+
+    .lead {
+        font-size: 14px;
+    }
+}
+
+/* ----------- About ----------- */
+.about-section {
+    width: 100%;
+    margin: 0;
+    padding: 60px 0;
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    color: #fff;
+}
+
+/* ✅ Full lebar tapi kasih padding kiri kanan biar tidak nempel */
+.about-section .container,
+.about-section .container-fluid {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 80px;
+    /* atur sesuai kebutuhan */
+    padding-right: 80px;
+    /* atur sesuai kebutuhan */
+}
+
+
+.about-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+
+.about-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    background: rgba(156, 149, 149, 0.15);
+}
+
+.about-icon {
+    font-size: 2.5rem;
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+/* CSS VHF */
+
+/* Station List */
+.custom-container {
+    max-width: 75%;
+    /* biar hampir full */
+    margin: auto;
+}
+#sidebar .nav-link {
+    border-radius: 8px;
+    margin: 4px 0;
+}
+
+#sidebar .nav-link.active {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+#sidebar .nav-link.link-dark:hover {
+    background-color: rgba(30, 60, 114, 0.08);
+}

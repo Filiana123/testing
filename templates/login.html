@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-5">
+            <div class="card shadow-sm p-4 p-md-5">
+                <div class="text-center mb-4">
+                    <img src="{{ url_for('static', filename='img/airnav_logo.png') }}" alt="AirNav" style="max-width:80px;">
+                    <div class="mt-2 fw-semibold">AirNav Surabaya</div>
+                </div>
+                <h4 class="text-center mb-2">Masuk</h4>
+                <p class="text-center text-muted mb-4">Silakan login untuk melanjutkan</p>
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                {% for category, message in messages %}
+                <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                    {{ message }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+                {% endfor %}
+                {% endif %}
+                {% endwith %}
+                <form method="POST">
+                    <div class="mb-3 input-group">
+                        <span class="input-group-text"><i class="bi bi-person"></i></span>
+                        <input type="text" name="username" class="form-control" placeholder="Masukkan Username" required>
+                    </div>
+                    <div class="mb-3 input-group">
+                        <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                        <input type="password" name="password" class="form-control" id="loginPassword" placeholder="Masukkan Password" required>
+                        <button type="button" class="btn btn-outline-secondary" id="toggleLoginPassword"><i class="bi bi-eye"></i></button>
+                    </div>
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </div>
+                </form>
+                <div class="text-center mt-3">
+                    <small>Belum punya akun? <a href="{{ url_for('auth.register') }}">Daftar di sini</a></small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        try {
+            const toggleLoginPassword = document.getElementById('toggleLoginPassword');
+            const loginPassword = document.getElementById('loginPassword');
+            if (toggleLoginPassword && loginPassword) {
+                toggleLoginPassword.addEventListener('click', function () {
+                    const type = loginPassword.getAttribute('type') === 'password' ? 'text' : 'password';
+                    loginPassword.setAttribute('type', type);
+                    this.innerHTML = type === 'password' ? '<i class=\"bi bi-eye\"></i>' : '<i class=\"bi bi-eye-slash\"></i>';
+                });
+            }
+        } catch (e) {}
+    });
+</script>
+{% endblock %}
+
+{% block footer %}{% endblock %}

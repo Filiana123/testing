@@ -1,0 +1,192 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=2">
+
+<style>
+
+    .home-section {
+        padding-top: 4rem !important;
+        padding-bottom: 0 !important;
+        padding-left: 0%;
+        padding-right: 0%;
+    }
+
+    .full-width-slider {
+        width: 100%;
+        margin-top: 2.5rem;
+        position: relative;
+        overflow: hidden; 
+    }
+
+    .mySwiper {
+        width: 100%;
+        height: 550px; 
+    }
+
+    .swiper-slide {
+        position: relative;
+        transition: all 0.5s ease;
+        opacity: 0.4; 
+        transform: scale(0.9); 
+    }
+
+    .swiper-slide-active {
+        opacity: 1; 
+        transform: scale(1);
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; 
+        object-position: center;
+        border-radius: 12px; 
+    }
+
+    .overlay-content {
+        position: absolute;
+        bottom: 50px;
+        left: 50px;
+        color: white;
+        text-align: left;
+        z-index: 10;
+        text-shadow: 2px 2px 15px rgba(0,0,0,0.8);
+        opacity: 0;
+        transition: 0.5s ease;
+    }
+
+    .swiper-slide-active .overlay-content {
+        opacity: 1;
+    }
+
+    .swiper-button-next, .swiper-button-prev {
+        color: white !important;
+        background: rgba(10, 31, 68, 0.7);
+        width: 55px;
+        height: 55px;
+        border-radius: 50%;
+    }
+    .swiper-button-next:after, .swiper-button-prev:after {
+        font-size: 22px;
+    }
+
+    @media (max-width: 992px) {
+        .mySwiper { height: 400px; }
+        .overlay-content { left: 30px; bottom: 30px; }
+    }
+    @media (max-width: 576px) {
+        .mySwiper { height: 320px; }
+    }
+</style>
+
+<section class="home-section text-center">
+    <div class="container" data-aos="fade-down">
+        <p class="text-uppercase fw-bold" style="color:#0a1f44; letter-spacing: 2px; margin-bottom: 5px;">Welcome to</p>
+        <h1 class="home-title" style="font-size: 3.5rem; font-weight: 800; color:#0a1f44;">AirNav Surabaya</h1>
+        <p class="lead" style="color:#0a1f44; opacity: 0.8;">Aviation Monitoring & Performance Check</p>
+    </div>
+
+    <div class="full-width-slider">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="{{ url_for('static', filename='img/llz.jpg') }}" alt="Localizer">
+                    <div class="overlay-content">
+                        <h2 class="fw-bold">Localizer System</h2>
+                        <p>Instrument Landing System Monitoring</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <img src="{{ url_for('static', filename='img/3.jpg') }}" alt="Monitoring">
+                    <div class="overlay-content">
+                        <h2 class="fw-bold">Real-time Analysis</h2>
+                        <p>Performance tracking for aviation safety</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <img src="{{ url_for('static', filename='img/1.jpg') }}" alt="Infrastructure">
+                    <div class="overlay-content">
+                        <h2 class="fw-bold">Infrastructure</h2>
+                        <p>State-of-the-art navigation facilities</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+
+<section class="about-section py-5 bg-light">
+    <div class="container-fluid">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="text-warning fw-bold">About Us</h2>
+            <div class="mx-auto" style="width: 60px; height: 4px; background: #dc3545; margin-bottom: 15px;"></div>
+            <p class="lead">Professional Navigation & Monitoring for Safer Skies</p>
+        </div>
+
+        <div class="row g-4 px-md-5">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="about-card text-center p-4 bg-white shadow-sm rounded">
+                    <div class="about-icon mb-3" style="font-size: 3rem; color: #dc3545;"><i class="fa-solid fa-satellite-dish"></i></div>
+                    <h5 class="fw-bold">Monitoring</h5>
+                    <p class="text-muted">Kami memantau alat navigasi penerbangan secara langsung untuk menjaga akurasi dan keamanan.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="about-card text-center p-4 bg-white shadow-sm rounded">
+                    <div class="about-icon mb-3" style="font-size: 3rem; color: #dc3545;"><i class="fa-solid fa-chart-line"></i></div>
+                    <h5 class="fw-bold">Performance Analysis</h5>
+                    <p class="text-muted">Analisis performa sistem untuk meningkatkan efisiensi dan mengoptimalkan jalur penerbangan.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="about-card text-center p-4 bg-white shadow-sm rounded">
+                    <div class="about-icon mb-3" style="font-size: 3rem; color: #dc3545;"><i class="fa-solid fa-headset"></i></div>
+                    <h5 class="fw-bold">24/7 Technical Support</h5>
+                    <p class="text-muted">Dukungan teknis penuh setiap saat untuk menjamin kelancaran operasional.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 1000, once: true });
+
+    var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1.2,
+        centeredSlides: true,
+        spaceBetween: 25,
+        loop: true,
+        speed: 1000,
+        grabCursor: true,
+        autoplay: {
+            delay: 4500,
+            disableOnInteraction: false,
+        },
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        breakpoints: {
+            992: { slidesPerView: 1.4, spaceBetween: 30 }, 
+            576: { slidesPerView: 1.1, spaceBetween: 15 }
+        }
+
+        
+    });
+</script>
+{% endblock %}
